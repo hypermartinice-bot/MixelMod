@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "joinanimation",
+  "version": "2.0.0",
+  "name": "Join Animation",
+  "description": "Skin-Animation bei Online/Offline auf MixelPixel.net",
+  "environment": "client",
+  "entrypoints": { "client": ["de.mrtom.joinanimation.JoinAnimationClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.4 <26.5",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,23 @@
+Join Animation (Fabric, Minecraft 26.4 / 26.4.1)
+
+JAR bauen - Variante A (ohne Installation, über GitHub)
+1. Auf github.com ein neues Repository anlegen.
+2. ZIP entpacken und den INHALT des Ordners "joinanimation" hochladen.
+   Wichtig: Der Ordner .github muss dabei sein (er ist manchmal ausgeblendet).
+   Falls er fehlt: "Add file > Create new file", Name .github/workflows/build.yml,
+   Inhalt aus der Datei build.yml einfügen.
+3. Reiter "Actions" > "Mod bauen" > Lauf öffnen > unten "joinanimation-jar" herunterladen.
+
+Variante B (am PC): JDK 25 und Gradle 9.8 installieren, im Ordner "gradle build".
+Die JAR liegt dann in build/libs.
+
+Installieren
+Fabric Loader 0.20.1 + Fabric API für deine Version, beide JARs in den Ordner mods.
+
+Benutzen (nur auf MixelPixel.net)
+/joinanimation  ->  Namen eingeben, "Hinzufügen".
+Online/Offline an- oder ausschalten, X entfernt den Spieler.
+▶ testet Online und Offline, "Gruß" testet die Begrüßung.
+
+Begrüßung: Schreibt jemand in der ersten Minute nach deinem Join deinen Namen,
+kommt die Animation (pro Spieler einmal).
